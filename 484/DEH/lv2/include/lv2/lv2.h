@@ -16,7 +16,7 @@
 #define MAKE_KERNEL_ADDRESS(addr) (0x8000000000000000ULL | ((uint32_t)addr))
 #define MKA MAKE_KERNEL_ADDRESS
 
-#define LV2_STATIC_CONTEXT(ret, name, args) asm("" \
+#define LV2_STATIC_CONTEXT(ret, name, args) __asm__ ( \
 "	.section \".text\"\n" \
 "	.align 2\n" \
 "	.p2align 3,,7\n" \
@@ -43,7 +43,7 @@
 ret name args; \
 ret _##name args
 
-#define LV2_CONTEXT(ret, name, args) asm("" \
+#define LV2_CONTEXT(ret, name, args) __asm__ ( \
 "	.section \".text\"\n" \
 "	.align 2\n" \
 "	.p2align 3,,7\n" \

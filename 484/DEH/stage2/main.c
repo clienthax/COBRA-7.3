@@ -277,7 +277,7 @@ LV2_HOOKED_FUNCTION(void, sys_cfw_new_poke, (uint64_t *addr, uint64_t value))
 	//DPRINTF("New poke called\n");
 
 	_sys_cfw_poke(addr, value);
-	asm volatile("icbi 0,%0; isync" :: "r"(addr));
+	__asm__ volatile("icbi 0,%0; isync" :: "r"(addr));
 }
 
 LV2_HOOKED_FUNCTION(void *, sys_cfw_memcpy, (void *dst, void *src, uint64_t len))

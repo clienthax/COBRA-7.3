@@ -89,7 +89,8 @@
 
 #define LV2_PATCHED_FUNCTION	LV2_CONTEXT
 
-#define LV2_HOOKED_FUNCTION(ret, name, args) asm("" \
+#define LV2_HOOKED_FUNCTION(ret, name, args) \
+__asm__ ( \
 "	.section \".text\"\n" \
 "	.align 2\n" \
 "	.p2align 3,,7\n" \
@@ -126,7 +127,8 @@
 ret name args; \
 ret _##name args
 
-#define LV2_HOOKED_FUNCTION_PRECALL_0(ret, name, args) asm("" \
+#define LV2_HOOKED_FUNCTION_PRECALL_0(ret, name, args) \
+__asm__ ( \
 "	.section \".text\"\n" \
 "	.align 2\n" \
 "	.p2align 3,,7\n" \
@@ -162,7 +164,8 @@ ret _##name args
 ret name args; \
 ret _##name args
 
-#define LV2_HOOKED_FUNCTION_PRECALL_1(ret, name, args) asm("" \
+#define LV2_HOOKED_FUNCTION_PRECALL_1(ret, name, args) \
+__asm__ ( \
 "	.section \".text\"\n" \
 "	.align 2\n" \
 "	.p2align 3,,7\n" \
@@ -200,7 +203,8 @@ ret _##name args
 ret name args; \
 ret _##name args
 
-#define LV2_HOOKED_FUNCTION_PRECALL_2(ret, name, args) asm("" \
+#define LV2_HOOKED_FUNCTION_PRECALL_2(ret, name, args) \
+__asm__ ( \
 "	.section \".text\"\n" \
 "	.align 2\n" \
 "	.p2align 3,,7\n" \
@@ -240,7 +244,8 @@ ret _##name args
 ret name args; \
 ret _##name args
 
-#define LV2_HOOKED_FUNCTION_PRECALL_3(ret, name, args) asm("" \
+#define LV2_HOOKED_FUNCTION_PRECALL_3(ret, name, args) \
+__asm__ ( \
 "	.section \".text\"\n" \
 "	.align 2\n" \
 "	.p2align 3,,7\n" \
@@ -282,7 +287,8 @@ ret _##name args
 ret name args; \
 ret _##name args
 
-#define LV2_HOOKED_FUNCTION_PRECALL_4(ret, name, args) asm("" \
+#define LV2_HOOKED_FUNCTION_PRECALL_4(ret, name, args) \
+__asm__ ( \
 "	.section \".text\"\n" \
 "	.align 2\n" \
 "	.p2align 3,,7\n" \
@@ -326,7 +332,8 @@ ret _##name args
 ret name args; \
 ret _##name args
 
-#define LV2_HOOKED_FUNCTION_PRECALL_5(ret, name, args) asm("" \
+#define LV2_HOOKED_FUNCTION_PRECALL_5(ret, name, args) \
+__asm__ ( \
 "	.section \".text\"\n" \
 "	.align 2\n" \
 "	.p2align 3,,7\n" \
@@ -372,7 +379,8 @@ ret _##name args
 ret name args; \
 ret _##name args
 
-#define LV2_HOOKED_FUNCTION_PRECALL_6(ret, name, args) asm("" \
+#define LV2_HOOKED_FUNCTION_PRECALL_6(ret, name, args) \
+__asm__ ( \
 "	.section \".text\"\n" \
 "	.align 2\n" \
 "	.p2align 3,,7\n" \
@@ -420,7 +428,8 @@ ret _##name args
 ret name args; \
 ret _##name args
 
-#define LV2_HOOKED_FUNCTION_PRECALL_7(ret, name, args) asm("" \
+#define LV2_HOOKED_FUNCTION_PRECALL_7(ret, name, args) \
+__asm__ ( \
 "	.section \".text\"\n" \
 "	.align 2\n" \
 "	.p2align 3,,7\n" \
@@ -470,7 +479,8 @@ ret _##name args
 ret name args; \
 ret _##name args
 
-#define LV2_HOOKED_FUNCTION_PRECALL_8(ret, name, args) asm("" \
+#define LV2_HOOKED_FUNCTION_PRECALL_8(ret, name, args) \
+__asm__ ( \
 "	.section \".text\"\n" \
 "	.align 2\n" \
 "	.p2align 3,,7\n" \
@@ -522,7 +532,8 @@ ret _##name args
 ret name args; \
 ret _##name args
 
-#define LV2_HOOKED_FUNCTION_PRECALL_SUCCESS_0(ret, name, args) asm("" \
+#define LV2_HOOKED_FUNCTION_PRECALL_SUCCESS_0(ret, name, args) \
+__asm__ ( \
 "	.section \".text\"\n" \
 "	.align 2\n" \
 "	.p2align 3,,7\n" \
@@ -561,7 +572,8 @@ ret _##name args
 ret name args; \
 ret _##name args
 
-#define LV2_HOOKED_FUNCTION_PRECALL_SUCCESS_1(ret, name, args) asm("" \
+#define LV2_HOOKED_FUNCTION_PRECALL_SUCCESS_1(ret, name, args) \
+__asm__ ( \
 "	.section \".text\"\n" \
 "	.align 2\n" \
 "	.p2align 3,,7\n" \
@@ -602,7 +614,8 @@ ret _##name args
 ret name args; \
 ret _##name args
 
-#define LV2_HOOKED_FUNCTION_PRECALL_SUCCESS_2(ret, name, args) asm("" \
+#define LV2_HOOKED_FUNCTION_PRECALL_SUCCESS_2(ret, name, args) \
+__asm__ ( \
 "	.section \".text\"\n" \
 "	.align 2\n" \
 "	.p2align 3,,7\n" \
@@ -645,7 +658,8 @@ ret _##name args
 ret name args; \
 ret _##name args
 
-#define LV2_HOOKED_FUNCTION_PRECALL_SUCCESS_3(ret, name, args) asm("" \
+#define LV2_HOOKED_FUNCTION_PRECALL_SUCCESS_3(ret, name, args) \
+__asm__ ( \
 "	.section \".text\"\n" \
 "	.align 2\n" \
 "	.p2align 3,,7\n" \
@@ -690,7 +704,8 @@ ret _##name args
 ret name args; \
 ret _##name args
 
-#define LV2_HOOKED_FUNCTION_PRECALL_SUCCESS_4(ret, name, args) asm("" \
+#define LV2_HOOKED_FUNCTION_PRECALL_SUCCESS_4(ret, name, args) \
+__asm__ ( \
 "	.section \".text\"\n" \
 "	.align 2\n" \
 "	.p2align 3,,7\n" \
@@ -737,7 +752,8 @@ ret _##name args
 ret name args; \
 ret _##name args
 
-#define LV2_HOOKED_FUNCTION_PRECALL_SUCCESS_5(ret, name, args) asm("" \
+#define LV2_HOOKED_FUNCTION_PRECALL_SUCCESS_5(ret, name, args) \
+__asm__ ( \
 "	.section \".text\"\n" \
 "	.align 2\n" \
 "	.p2align 3,,7\n" \
@@ -786,7 +802,8 @@ ret _##name args
 ret name args; \
 ret _##name args
 
-#define LV2_HOOKED_FUNCTION_PRECALL_SUCCESS_6(ret, name, args) asm("" \
+#define LV2_HOOKED_FUNCTION_PRECALL_SUCCESS_6(ret, name, args) \
+__asm__ ( \
 "	.section \".text\"\n" \
 "	.align 2\n" \
 "	.p2align 3,,7\n" \
@@ -837,7 +854,8 @@ ret _##name args
 ret name args; \
 ret _##name args
 
-#define LV2_HOOKED_FUNCTION_PRECALL_SUCCESS_7(ret, name, args) asm("" \
+#define LV2_HOOKED_FUNCTION_PRECALL_SUCCESS_7(ret, name, args) \
+__asm__ ( \
 "	.section \".text\"\n" \
 "	.align 2\n" \
 "	.p2align 3,,7\n" \
@@ -890,7 +908,8 @@ ret _##name args
 ret name args; \
 ret _##name args
 
-#define LV2_HOOKED_FUNCTION_PRECALL_SUCCESS_8(ret, name, args) asm("" \
+#define LV2_HOOKED_FUNCTION_PRECALL_SUCCESS_8(ret, name, args) \
+__asm__ ( \
 "	.section \".text\"\n" \
 "	.align 2\n" \
 "	.p2align 3,,7\n" \
@@ -945,7 +964,8 @@ ret _##name args
 ret name args; \
 ret _##name args
 
-#define LV2_HOOKED_FUNCTION_POSTCALL_0(ret, name, args) asm("" \
+#define LV2_HOOKED_FUNCTION_POSTCALL_0(ret, name, args) \
+__asm__ ( \
 "	.section \".text\"\n" \
 "	.align 2\n" \
 "	.p2align 3,,7\n" \
@@ -982,7 +1002,8 @@ ret _##name args
 ret name args; \
 ret _##name args
 
-#define LV2_HOOKED_FUNCTION_POSTCALL_1(ret, name, args) asm("" \
+#define LV2_HOOKED_FUNCTION_POSTCALL_1(ret, name, args) \
+__asm__ ( \
 "	.section \".text\"\n" \
 "	.align 2\n" \
 "	.p2align 3,,7\n" \
@@ -1021,7 +1042,8 @@ ret _##name args
 ret name args; \
 ret _##name args
 
-#define LV2_HOOKED_FUNCTION_POSTCALL_2(ret, name, args) asm("" \
+#define LV2_HOOKED_FUNCTION_POSTCALL_2(ret, name, args) \
+__asm__ ( \
 "	.section \".text\"\n" \
 "	.align 2\n" \
 "	.p2align 3,,7\n" \
@@ -1062,7 +1084,8 @@ ret _##name args
 ret name args; \
 ret _##name args
 
-#define LV2_HOOKED_FUNCTION_POSTCALL_3(ret, name, args) asm("" \
+#define LV2_HOOKED_FUNCTION_POSTCALL_3(ret, name, args) \
+__asm__ ( \
 "	.section \".text\"\n" \
 "	.align 2\n" \
 "	.p2align 3,,7\n" \
@@ -1105,7 +1128,8 @@ ret _##name args
 ret name args; \
 ret _##name args
 
-#define LV2_HOOKED_FUNCTION_POSTCALL_4(ret, name, args) asm("" \
+#define LV2_HOOKED_FUNCTION_POSTCALL_4(ret, name, args) \
+__asm__ ( \
 "	.section \".text\"\n" \
 "	.align 2\n" \
 "	.p2align 3,,7\n" \
@@ -1150,7 +1174,8 @@ ret _##name args
 ret name args; \
 ret _##name args
 
-#define LV2_HOOKED_FUNCTION_POSTCALL_5(ret, name, args) asm("" \
+#define LV2_HOOKED_FUNCTION_POSTCALL_5(ret, name, args) \
+__asm__ ( \
 "	.section \".text\"\n" \
 "	.align 2\n" \
 "	.p2align 3,,7\n" \
@@ -1197,7 +1222,8 @@ ret _##name args
 ret name args; \
 ret _##name args
 
-#define LV2_HOOKED_FUNCTION_POSTCALL_6(ret, name, args) asm("" \
+#define LV2_HOOKED_FUNCTION_POSTCALL_6(ret, name, args) \
+__asm__ ( \
 "	.section \".text\"\n" \
 "	.align 2\n" \
 "	.p2align 3,,7\n" \
@@ -1246,7 +1272,8 @@ ret _##name args
 ret name args; \
 ret _##name args
 
-#define LV2_HOOKED_FUNCTION_POSTCALL_7(ret, name, args) asm("" \
+#define LV2_HOOKED_FUNCTION_POSTCALL_7(ret, name, args) \
+__asm__ ( \
 "	.section \".text\"\n" \
 "	.align 2\n" \
 "	.p2align 3,,7\n" \
@@ -1297,7 +1324,8 @@ ret _##name args
 ret name args; \
 ret _##name args
 
-#define LV2_HOOKED_FUNCTION_POSTCALL_8(ret, name, args) asm("" \
+#define LV2_HOOKED_FUNCTION_POSTCALL_8(ret, name, args) \
+__asm__ ( \
 "	.section \".text\"\n" \
 "	.align 2\n" \
 "	.p2align 3,,7\n" \
@@ -1350,7 +1378,8 @@ ret _##name args
 ret name args; \
 ret _##name args
 
-#define LV2_HOOKED_FUNCTION_COND_POSTCALL_0(ret, name, args) asm("" \
+#define LV2_HOOKED_FUNCTION_COND_POSTCALL_0(ret, name, args) \
+__asm__ ( \
 "	.section \".text\"\n" \
 "	.align 2\n" \
 "	.p2align 3,,7\n" \
@@ -1390,7 +1419,8 @@ ret _##name args
 ret name args; \
 ret _##name args
 
-#define LV2_HOOKED_FUNCTION_COND_POSTCALL_1(ret, name, args) asm("" \
+#define LV2_HOOKED_FUNCTION_COND_POSTCALL_1(ret, name, args) \
+__asm__ ( \
 "	.section \".text\"\n" \
 "	.align 2\n" \
 "	.p2align 3,,7\n" \
@@ -1432,7 +1462,8 @@ ret _##name args
 ret name args; \
 ret _##name args
 
-#define LV2_HOOKED_FUNCTION_COND_POSTCALL_2(ret, name, args) asm("" \
+#define LV2_HOOKED_FUNCTION_COND_POSTCALL_2(ret, name, args) \
+__asm__ ( \
 "	.section \".text\"\n" \
 "	.align 2\n" \
 "	.p2align 3,,7\n" \
@@ -1476,7 +1507,8 @@ ret _##name args
 ret name args; \
 ret _##name args
 
-#define LV2_HOOKED_FUNCTION_COND_POSTCALL_3(ret, name, args) asm("" \
+#define LV2_HOOKED_FUNCTION_COND_POSTCALL_3(ret, name, args) \
+__asm__ ( \
 "	.section \".text\"\n" \
 "	.align 2\n" \
 "	.p2align 3,,7\n" \
@@ -1522,7 +1554,8 @@ ret _##name args
 ret name args; \
 ret _##name args
 
-#define LV2_HOOKED_FUNCTION_COND_POSTCALL_4(ret, name, args) asm("" \
+#define LV2_HOOKED_FUNCTION_COND_POSTCALL_4(ret, name, args) \
+__asm__ ( \
 "	.section \".text\"\n" \
 "	.align 2\n" \
 "	.p2align 3,,7\n" \
@@ -1570,7 +1603,8 @@ ret _##name args
 ret name args; \
 ret _##name args
 
-#define LV2_HOOKED_FUNCTION_COND_POSTCALL_5(ret, name, args) asm("" \
+#define LV2_HOOKED_FUNCTION_COND_POSTCALL_5(ret, name, args) \
+__asm__ ( \
 "	.section \".text\"\n" \
 "	.align 2\n" \
 "	.p2align 3,,7\n" \
@@ -1620,7 +1654,8 @@ ret _##name args
 ret name args; \
 ret _##name args
 
-#define LV2_HOOKED_FUNCTION_COND_POSTCALL_6(ret, name, args) asm("" \
+#define LV2_HOOKED_FUNCTION_COND_POSTCALL_6(ret, name, args) \
+__asm__ ( \
 "	.section \".text\"\n" \
 "	.align 2\n" \
 "	.p2align 3,,7\n" \
@@ -1672,7 +1707,8 @@ ret _##name args
 ret name args; \
 ret _##name args
 
-#define LV2_HOOKED_FUNCTION_COND_POSTCALL_7(ret, name, args) asm("" \
+#define LV2_HOOKED_FUNCTION_COND_POSTCALL_7(ret, name, args) \
+__asm__ ( \
 "	.section \".text\"\n" \
 "	.align 2\n" \
 "	.p2align 3,,7\n" \
@@ -1726,7 +1762,8 @@ ret _##name args
 ret name args; \
 ret _##name args
 
-#define LV2_HOOKED_FUNCTION_COND_POSTCALL_8(ret, name, args) asm("" \
+#define LV2_HOOKED_FUNCTION_COND_POSTCALL_8(ret, name, args) \
+__asm__ ( \
 "	.section \".text\"\n" \
 "	.align 2\n" \
 "	.p2align 3,,7\n" \
@@ -1782,7 +1819,8 @@ ret _##name args
 ret name args; \
 ret _##name args
 
-#define LV2_MULTIPLE_RETURN_2(ret, name, args) asm("" \
+#define LV2_MULTIPLE_RETURN_2(ret, name, args) \
+__asm__ ( \
 "	.section \".text\"\n" \
 "	.align 2\n" \
 "	.p2align 3,,7\n" \
@@ -1819,7 +1857,8 @@ ret _##name args
 ret name args; \
 ret _##name args
 
-#define LV2_MULTIPLE_RETURN_7(ret, name, args) asm("" \
+#define LV2_MULTIPLE_RETURN_7(ret, name, args) \
+__asm__ ( \
 "	.section \".text\"\n" \
 "	.align 2\n" \
 "	.p2align 3,,7\n" \

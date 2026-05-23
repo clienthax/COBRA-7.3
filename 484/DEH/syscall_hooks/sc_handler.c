@@ -209,8 +209,8 @@ static void __attribute__((noinline)) handle_postcall(sc_pool_elmnt_t *pe, uint6
 LV2_PATCHED_FUNCTION(uint64_t, syscall_handler, (uint64_t r3, uint64_t r4, uint64_t r5, uint64_t r6, uint64_t r7, uint64_t r8, uint64_t r9, uint64_t r10))
 {
 	// Figure out arguments, original syscall location, etc
-	register uint64_t r11 asm("r11");
-	register uint64_t r13 asm("r13");
+	register uint64_t r11 __asm__("r11");
+	register uint64_t r13 __asm__("r13");
 
 	uint64_t p = r13;
 	uint16_t num = (uint16_t)(r11/8);
@@ -261,10 +261,10 @@ LV2_PATCHED_FUNCTION(uint64_t, syscall_handler, (uint64_t r3, uint64_t r4, uint6
 	uint64_t res = syscall(r3, r4, r5, r6, r7, r8, r9, r10);
 
 	#ifndef SC_AVOID_LARGE_STACK
-		volatile register uint64_t _ret_r4 asm("r4");
-		volatile register uint64_t _ret_r5 asm("r5");
-		volatile register uint64_t _ret_r6 asm("r6");
-		volatile register uint64_t _ret_r7 asm("r7");
+		volatile register uint64_t _ret_r4 __asm__("r4");
+		volatile register uint64_t _ret_r5 __asm__("r5");
+		volatile register uint64_t _ret_r6 __asm__("r6");
+		volatile register uint64_t _ret_r7 __asm__("r7");
 
 		uint64_t ret_r4 = _ret_r4;
 		uint64_t ret_r5 = _ret_r5;

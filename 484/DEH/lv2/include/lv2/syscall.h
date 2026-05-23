@@ -304,7 +304,7 @@
 
 #define LV2_SYSCALL	LV2_CONTEXT
 
-#define LV2_SYSCALL2(ret, name, args) asm("" \
+#define LV2_SYSCALL2(ret, name, args) __asm__ ( \
 "	.section \".text\"\n" \
 "	.align 2\n" \
 "	.p2align 3,,7\n" \

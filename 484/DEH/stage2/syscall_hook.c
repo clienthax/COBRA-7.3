@@ -36,8 +36,8 @@
  */
 LV2_PATCHED_FUNCTION(uint64_t, syscall_handler, (uint64_t r3, uint64_t r4, uint64_t r5, uint64_t r6, uint64_t r7, uint64_t r8, uint64_t r9, uint64_t r10))
 {
-	register uint64_t r11 asm("r11");
-	register uint64_t r13 asm("r13");
+	register uint64_t r11 __asm__("r11");
+	register uint64_t r13 __asm__("r13");
 	uint64_t num, p;
 	f_desc_t func;
 
