@@ -1,0 +1,5 @@
+add_subdirectory(lv2gen)
+add_subdirectory(stage0_file)
+add_subdirectory(stage2)
+add_subdirectory(test_payload)
+add_subdirectory(syscall_hooks)
